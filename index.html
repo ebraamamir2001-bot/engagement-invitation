@@ -1,16 +1,163 @@
-<!doctype html><html lang="ar" dir="rtl"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>دعوة خطوبة</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="c">
-<h1>Ebram & Aycel</h1>
-<img src="images/invitation.jpg" class="inv">
-<p>الأربعاء 5 أغسطس 2026 - 7:00 مساءً</p>
-<p>دار المدفعية - قاعة النيل</p>
-<div id="cd"></div>
-<form onsubmit="return submitForm(event)">
-<input id="name" placeholder="الاسم بالكامل" required>
-<select id="count"><option>1</option><option>2</option><option>3</option><option>4+</option></select>
-<button>تأكيد الحضور</button></form>
-<p id="msg"></p>
-<a target="_blank" href="https://maps.google.com/?q=دار+المدفعية+قاعة+النيل">فتح الموقع</a>
-</div><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ebram &amp; Aycel — Engagement Celebration</title>
+<meta name="description" content="Join Ebram &amp; Aycel to celebrate their engagement on Wednesday, August 5, 2026 at Al-Madfaeya House, Nile Hall, Cairo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- botanical corner ornaments -->
+<svg class="leaf leaf--tl" viewBox="0 0 220 220" aria-hidden="true"><use href="#leafSprig"/></svg>
+<svg class="leaf leaf--br" viewBox="0 0 220 220" aria-hidden="true"><use href="#leafSprig"/></svg>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="leafSprig" viewBox="0 0 220 220">
+    <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+      <path d="M10 10 C 60 30, 90 60, 110 110" />
+      <ellipse cx="35" cy="28" rx="14" ry="8" transform="rotate(35 35 28)" fill="currentColor" opacity=".18"/>
+      <ellipse cx="55" cy="45" rx="15" ry="9" transform="rotate(35 55 45)" fill="currentColor" opacity=".22"/>
+      <ellipse cx="75" cy="65" rx="16" ry="9" transform="rotate(35 75 65)" fill="currentColor" opacity=".26"/>
+      <ellipse cx="93" cy="88" rx="15" ry="8" transform="rotate(35 93 88)" fill="currentColor" opacity=".3"/>
+      <path d="M25 20 C 15 45, 10 70, 30 95" opacity=".7"/>
+      <ellipse cx="18" cy="42" rx="10" ry="6" transform="rotate(70 18 42)" fill="currentColor" opacity=".16"/>
+      <ellipse cx="16" cy="66" rx="10" ry="6" transform="rotate(70 16 66)" fill="currentColor" opacity=".2"/>
+    </g>
+  </symbol>
+</svg>
+
+<header class="hero">
+  <p class="eyebrow reveal">The Engagement Of</p>
+
+  <div class="archwrap reveal">
+    <svg class="archtext" viewBox="0 0 400 90" aria-hidden="true">
+      <path id="archPath" d="M20,90 A180,180 0 0 1 380,90" fill="none"/>
+      <text><textPath href="#archPath" startOffset="50%" text-anchor="middle">Save the Date</textPath></text>
+    </svg>
+    <div class="arch-frame">
+      <img src="images/invitation.jpg" alt="Ebram and Aycel" class="arch-photo">
+    </div>
+  </div>
+
+  <h1 class="names reveal">Ebram <span class="amp">&amp;</span> Aycel</h1>
+  <p class="tagline reveal">invite you to celebrate their engagement</p>
+
+  <div class="datechip reveal">
+    <span>AUG</span><strong>05</strong><span>2026</span>
+  </div>
+  <p class="daytime reveal">Wednesday · 7:00 PM · Cairo, Egypt</p>
+
+  <a href="#rsvp" class="scrollcue" aria-label="Scroll to RSVP">
+    <span></span>
+  </a>
+</header>
+
+<main>
+
+  <section class="section countdown-section">
+    <p class="label reveal">Counting down to the big day</p>
+    <div class="countdown reveal" id="cd" aria-live="polite">
+      <div class="cbox"><span id="cd-d">00</span><small>Days</small></div>
+      <div class="cbox"><span id="cd-h">00</span><small>Hours</small></div>
+      <div class="cbox"><span id="cd-m">00</span><small>Minutes</small></div>
+      <div class="cbox"><span id="cd-s">00</span><small>Seconds</small></div>
+    </div>
+  </section>
+
+  <section class="section story-section">
+    <div class="divider reveal"><span></span><em>&#10047;</em><span></span></div>
+    <p class="story reveal">
+      From a quiet first hello to a lifetime they're just beginning to write —
+      Ebram and Aycel can't wait to gather the people they love and celebrate
+      this new chapter together. Your presence would mean the world to them.
+    </p>
+  </section>
+
+  <section class="section schedule-section">
+    <p class="label reveal">The Evening</p>
+    <h2 class="h2 reveal">How the night unfolds</h2>
+    <ol class="timeline">
+      <li class="reveal"><span class="t-time">7:00 PM</span><span class="t-dot"></span><span class="t-text">Guest arrival &amp; welcome</span></li>
+      <li class="reveal"><span class="t-time">7:30 PM</span><span class="t-dot"></span><span class="t-text">Engagement ceremony</span></li>
+      <li class="reveal"><span class="t-time">8:30 PM</span><span class="t-dot"></span><span class="t-text">Dinner is served</span></li>
+      <li class="reveal"><span class="t-time">9:30 PM</span><span class="t-dot"></span><span class="t-text">Music, dancing &amp; celebration</span></li>
+    </ol>
+  </section>
+
+  <section class="section venue-section">
+    <p class="label reveal">Where To Find Us</p>
+    <div class="venue-card reveal">
+      <svg class="venue-art" viewBox="0 0 300 180" aria-hidden="true">
+        <rect x="0" y="0" width="300" height="180" rx="18" fill="var(--cream-deep)"/>
+        <path d="M150 40 L150 140 M110 70 L190 70 M100 140 L200 140" stroke="var(--gold)" stroke-width="2" opacity=".55"/>
+        <circle cx="150" cy="55" r="9" fill="var(--wine)" opacity=".85"/>
+        <path d="M150 55 c 0 14 -18 18 -18 34 c 0 10 8 18 18 18 s 18 -8 18 -18 c 0 -16 -18 -20 -18 -34 z" fill="none" stroke="var(--gold)" stroke-width="1.4" opacity=".7"/>
+      </svg>
+      <h3>Al-Madfaeya House</h3>
+      <p>Nile Hall · Cairo, Egypt</p>
+      <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://maps.google.com/?q=%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%85%D8%AF%D9%81%D8%B9%D9%8A%D8%A9+%D9%82%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D9%86%D9%8A%D9%84">Open in Google Maps</a>
+    </div>
+  </section>
+
+  <section id="rsvp" class="section rsvp-section">
+    <p class="label reveal">Kindly Respond</p>
+    <h2 class="h2 reveal">Will you join us?</h2>
+    <form class="rsvp-card reveal" id="rsvpForm" novalidate>
+      <label>
+        Full name
+        <input id="name" name="name" placeholder="Your full name" required>
+      </label>
+
+      <div class="row2">
+        <label>
+          Number of guests
+          <select id="count" name="count">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4+</option>
+          </select>
+        </label>
+        <label>
+          Will you attend?
+          <select id="attending" name="attending">
+            <option value="yes">Joyfully yes</option>
+            <option value="no">Sadly, can't make it</option>
+          </select>
+        </label>
+      </div>
+
+      <label>
+        Message for the couple <span class="optional">(optional)</span>
+        <textarea id="wish" name="wish" rows="2" placeholder="Leave a wish or a note..."></textarea>
+      </label>
+
+      <button type="submit" class="btn btn--solid">Confirm My RSVP</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </section>
+
+  <section class="section wishes-section">
+    <p class="label reveal">Well Wishes</p>
+    <h2 class="h2 reveal">From family &amp; friends</h2>
+    <div class="wishwall reveal" id="wishwall">
+      <p class="wishwall-empty" id="wishEmpty">Be the first to leave a message above. It will appear here for everyone celebrating on this page.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="monogram">E <span>&amp;</span> A</p>
+  <p>Ebram &amp; Aycel · August 5, 2026</p>
+  <p class="footer-note">Made with love for our engagement day</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
