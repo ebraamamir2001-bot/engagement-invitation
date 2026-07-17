@@ -49,7 +49,7 @@ if ("IntersectionObserver" in window) {
    Until you paste a real URL here, submissions are only kept in
    this browser (localStorage) so the form still works for testing.
 ---------------------------------------------------------------- */
-const SHEET_ENDPOINT = "https://script.google.com/macros/library/d/19bWrojnBVN-M-_70XGx1QuTLG0Y8n3vx60sj3HDK8Zcw9Sg3ExrO7nWs/2";
+const SHEET_ENDPOINT = "https://script.google.com/macros/s/AKfycbw2k3YQ8o_duZN7fJkiKAYZo44-hFS8FVrgoAIyU79JkPfh6vbaPUa_VUTn9OuHuzL3/exec";
 
 function sendToSheet(entry) {
   if (!SHEET_ENDPOINT || SHEET_ENDPOINT.startsWith("PASTE_")) {
