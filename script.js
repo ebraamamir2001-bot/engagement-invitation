@@ -111,7 +111,6 @@ function renderWishes() {
 document.getElementById("rsvpForm").addEventListener("submit", function (e) {
   e.preventDefault();
   const name = document.getElementById("name").value.trim();
-  const count = document.getElementById("count").value;
   const attending = document.getElementById("attending").value;
   const wish = document.getElementById("wish").value.trim();
   const msg = document.getElementById("msg");
@@ -134,7 +133,7 @@ document.getElementById("rsvpForm").addEventListener("submit", function (e) {
 
     msg.textContent =
       attending === "yes"
-        ? `Thank you, ${name}! We've saved your seat${count !== "1" ? "s" : ""} for August 5th.`
+        ? `Thank you, ${name}! We've saved your seat for August 5th.`
         : `Thank you, ${name}. We'll miss you, but we appreciate you letting us know.`;
 
     if (!sentToSheet) {
