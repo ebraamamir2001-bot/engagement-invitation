@@ -40,7 +40,7 @@
       <text><textPath href="#archPath" startOffset="50%" text-anchor="middle">Save the Date</textPath></text>
     </svg>
     <div class="arch-frame">
-      <img src="images/invitation1.jpg" alt="Ebram and Aycel" class="arch-photo">
+      <img src="images/invitation.jpg" alt="Ebram and Aycel" class="arch-photo">
     </div>
   </div>
 
@@ -50,7 +50,7 @@
   <div class="datechip reveal">
     <span>AUG</span><strong>05</strong><span>2026</span>
   </div>
-  <p class="daytime reveal">Wednesday · 8:00 PM · Cairo, Egypt</p>
+  <p class="daytime reveal">Wednesday · 7:00 PM · Cairo, Egypt</p>
 
   <a href="#rsvp" class="scrollcue" aria-label="Scroll to RSVP">
     <span></span>
@@ -82,9 +82,10 @@
     <p class="label reveal">The Evening</p>
     <h2 class="h2 reveal">How the night unfolds</h2>
     <ol class="timeline">
-      <li class="reveal"><span class="t-time">8:00 PM</span><span class="t-dot"></span><span class="t-text">Guest arrival &amp; welcome</span></li>
-      <li class="reveal"><span class="t-time">8:30 PM</span><span class="t-dot"></span><span class="t-text">Engagement ceremony</span></li>
-      <li class="reveal"><span class="t-time">9:00 PM</span><span class="t-dot"></span><span class="t-text">Dinner is served</span></li>
+      <li class="reveal"><span class="t-time">7:00 PM</span><span class="t-dot"></span><span class="t-text">Guest arrival &amp; welcome</span></li>
+      <li class="reveal"><span class="t-time">7:30 PM</span><span class="t-dot"></span><span class="t-text">Engagement ceremony</span></li>
+      <li class="reveal"><span class="t-time">8:30 PM</span><span class="t-dot"></span><span class="t-text">Dinner is served</span></li>
+      <li class="reveal"><span class="t-time">9:30 PM</span><span class="t-dot"></span><span class="t-text">Music, dancing &amp; celebration</span></li>
     </ol>
   </section>
 
@@ -114,6 +115,15 @@
 
       <div class="row2">
         <label>
+          Number of guests
+          <select id="count" name="count">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4+</option>
+          </select>
+        </label>
+        <label>
           Will you attend?
           <select id="attending" name="attending">
             <option value="yes">Joyfully yes</option>
@@ -139,26 +149,25 @@
       <p class="wishwall-empty" id="wishEmpty">Be the first to leave a message above. It will appear here for everyone celebrating on this page.</p>
     </div>
   </section>
-  
+
+  <section class="section closing-section">
+    <div class="divider reveal"><span></span><em>&#10047;</em><span></span></div>
+    <p class="label reveal">One More Look</p>
+    <div class="closing-frame reveal">
+      <img src="images/closing.jpg" alt="Ebram and Aycel" class="closing-photo"
+           onerror="this.closest('.closing-frame').classList.add('closing-frame--empty')">
+      <p class="closing-frame__hint">Add a second photo as <code>images/closing.jpg</code> and it will appear here.</p>
+    </div>
+    <p class="closing-line reveal">We can't wait to celebrate with you.</p>
+  </section>
 
 </main>
-
-
 
 <footer class="footer">
   <p class="monogram">E <span>&amp;</span> A</p>
   <p>Ebram &amp; Aycel · August 5, 2026</p>
   <p class="footer-note">Made with love for our engagement day</p>
 </footer>
- <div class="archwrap reveal">
-    <svg class="archtext" viewBox="0 0 400 90" aria-hidden="true">
-      <path id="archPath" d="M20,90 A180,180 0 0 1 380,90" fill="none"/>
-      <text><textPath href="#archPath" startOffset="50%" text-anchor="middle">Save the Date</textPath></text>
-    </svg>
-    <div class="arch-frame">
-      <img src="images/picture.jpg" alt="Ebram and Aycel" class="arch-photo">
-    </div>
-  </div>
 
 <script src="script.js"></script>
 </body>
