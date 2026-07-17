@@ -121,7 +121,7 @@ document.getElementById("rsvpForm").addEventListener("submit", function (e) {
     return;
   }
 
-  const entry = { name, count, attending, wish, ts: Date.now() };
+  const entry = { name, attending, wish, ts: Date.now() };
 
   submitBtn.disabled = true;
   submitBtn.textContent = "Sending...";
@@ -141,7 +141,7 @@ document.getElementById("rsvpForm").addEventListener("submit", function (e) {
     }
 
     submitBtn.disabled = false;
-    submitBtn.textContent = "Confirm My RSVP";
+    submitBtn.textContent = "Confirm My message";
     this.reset();
     renderWishes();
   });
