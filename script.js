@@ -49,7 +49,7 @@ if ("IntersectionObserver" in window) {
    Until you paste a real URL here, submissions are only kept in
    this browser (localStorage) so the form still works for testing.
 ---------------------------------------------------------------- */
-const SHEET_ENDPOINT = "https://docs.google.com/spreadsheets/d/1LzKaz49MLDLDYpHRxxyzm29QbBEBWytsxaaGICbHIWk/edit?gid=0#gid=0";
+const SHEET_ENDPOINT = "https://script.google.com/macros/s/AKfycbw2l04IaNysynRxWCHQXiXiRjAvmyrZKEJid9-DEMPIlio7rlW5JiNu-w_4ZU-ZIUs/exec";
 
 function sendToSheet(entry) {
   if (!SHEET_ENDPOINT || SHEET_ENDPOINT.startsWith("PASTE_")) {
